@@ -2,9 +2,7 @@
 
 A machine learning project that detects phishing URLs. URLs are cleaned, tokenized, stemmed and converted into numerical features with CountVectorizer, then classified as **good** or **bad** (phishing). Three models are compared and the best one powers a Streamlit app. The goal is to flag malicious URLs before users visit harmful websites.
 
-![App screenshot](screenshot.png)
-
-**Live demo:** add your Streamlit link here
+**Live demo:** https://agents-cou-eplw9bgkhnesk8yfh4hyej.streamlit.app/
 
 ## Features 🚀
 
